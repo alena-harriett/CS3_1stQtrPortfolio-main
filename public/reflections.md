@@ -35,7 +35,7 @@
 
 #### **In the activities that were done in class, list at least two that you think were effective and at least two that you think not effective in helping you understand topics in our course and why?**
 - Effective
-    - Guided Practice - Slow pace, speedy feedback.
+    - Guided Practice in Class Discussions - Slow pace, speedy feedback.
     - Graded Exercises - Own pace.
 - Ineffective
     - Long Test - Fast pace, high-pressure.
